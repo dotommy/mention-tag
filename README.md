@@ -37,11 +37,12 @@ Open the add-on's options (Add-ons Manager → Mention Tag → Options):
 
 ## Install
 
-### From Thunderbird Add-ons
+### From Thunderbird Add-ons (recommended)
 
-<!-- Link goes here once the add-on is approved on addons.thunderbird.net -->
-Not published yet — coming to
-[addons.thunderbird.net](https://addons.thunderbird.net) soon.
+[![Get it on Thunderbird Add-ons](https://img.shields.io/badge/Get%20it%20on-Thunderbird%20Add--ons-0a84ff?logo=thunderbird&logoColor=white)](https://addons.thunderbird.net/thunderbird/addon/mention-tag/)
+
+Install directly from
+[addons.thunderbird.net](https://addons.thunderbird.net/thunderbird/addon/mention-tag/).
 
 ### From a release `.xpi`
 
