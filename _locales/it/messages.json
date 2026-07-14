@@ -1,0 +1,27 @@
+{
+  "extName": { "message": "Mention Tag" },
+  "extDesc": {
+    "message": "Digita @ durante la composizione per menzionare un contatto della rubrica — lo inserisce come link mailto e aggiunge la persona a un campo destinatario."
+  },
+  "optionsTitle": { "message": "Mention Tag — Impostazioni" },
+  "sectionMention": { "message": "Menzione" },
+  "optUseMailto": { "message": "Inserisci come link mailto (altrimenti testo semplice)" },
+  "optAtPrefix": { "message": "Aggiungi il prefisso “@” al nome" },
+  "optBold": { "message": "Mostra il nome in grassetto" },
+  "sectionRecipient": { "message": "Destinatario" },
+  "recipientHint": { "message": "Dove aggiungere automaticamente il contatto menzionato." },
+  "fieldLabel": { "message": "Campo:" },
+  "recipNone": { "message": "Nessuno" },
+  "recipTo": { "message": "A (To)" },
+  "recipCc": { "message": "Cc" },
+  "recipBcc": { "message": "Ccn (Bcc)" },
+  "sectionBooks": { "message": "Rubriche da cercare" },
+  "booksHint": {
+    "message": "Deseleziona le rubriche che non vuoi includere nei suggerimenti."
+  },
+  "booksLoading": { "message": "Caricamento…" },
+  "booksError": { "message": "Impossibile leggere le rubriche." },
+  "saveBtn": { "message": "Salva" },
+  "savedMsg": { "message": "Salvato ✓" },
+  "noContact": { "message": "(nessun contatto trovato)" }
+}

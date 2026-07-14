@@ -1,0 +1,7 @@
+# Built package — produced by GitHub Actions, never committed
+*.xpi
+*.zip
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db

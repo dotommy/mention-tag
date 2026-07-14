@@ -1,0 +1,27 @@
+{
+  "extName": { "message": "Mention Tag" },
+  "extDesc": {
+    "message": "Type @ while composing to mention a contact from your address book — insert it as a mailto link and add the person to a recipient field."
+  },
+  "optionsTitle": { "message": "Mention Tag — Settings" },
+  "sectionMention": { "message": "Mention" },
+  "optUseMailto": { "message": "Insert as a mailto link (otherwise plain text)" },
+  "optAtPrefix": { "message": "Add the “@” prefix to the name" },
+  "optBold": { "message": "Show the name in bold" },
+  "sectionRecipient": { "message": "Recipient" },
+  "recipientHint": { "message": "Where to automatically add the mentioned contact." },
+  "fieldLabel": { "message": "Field:" },
+  "recipNone": { "message": "None" },
+  "recipTo": { "message": "To" },
+  "recipCc": { "message": "Cc" },
+  "recipBcc": { "message": "Bcc" },
+  "sectionBooks": { "message": "Address books to search" },
+  "booksHint": {
+    "message": "Uncheck the address books you don't want in the suggestions."
+  },
+  "booksLoading": { "message": "Loading…" },
+  "booksError": { "message": "Could not read the address books." },
+  "saveBtn": { "message": "Save" },
+  "savedMsg": { "message": "Saved ✓" },
+  "noContact": { "message": "(no contact found)" }
+}

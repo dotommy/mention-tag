@@ -1,0 +1,27 @@
+{
+  "extName": { "message": "Mention Tag" },
+  "extDesc": {
+    "message": "Tapez @ lors de la rédaction pour mentionner un contact du carnet d'adresses — inséré comme lien mailto et la personne ajoutée à un champ destinataire."
+  },
+  "optionsTitle": { "message": "Mention Tag — Paramètres" },
+  "sectionMention": { "message": "Mention" },
+  "optUseMailto": { "message": "Insérer comme lien mailto (sinon texte simple)" },
+  "optAtPrefix": { "message": "Ajouter le préfixe « @ » au nom" },
+  "optBold": { "message": "Afficher le nom en gras" },
+  "sectionRecipient": { "message": "Destinataire" },
+  "recipientHint": { "message": "Où ajouter automatiquement le contact mentionné." },
+  "fieldLabel": { "message": "Champ :" },
+  "recipNone": { "message": "Aucun" },
+  "recipTo": { "message": "À (To)" },
+  "recipCc": { "message": "Cc" },
+  "recipBcc": { "message": "Cci (Bcc)" },
+  "sectionBooks": { "message": "Carnets d'adresses à rechercher" },
+  "booksHint": {
+    "message": "Décochez les carnets d'adresses que vous ne voulez pas dans les suggestions."
+  },
+  "booksLoading": { "message": "Chargement…" },
+  "booksError": { "message": "Impossible de lire les carnets d'adresses." },
+  "saveBtn": { "message": "Enregistrer" },
+  "savedMsg": { "message": "Enregistré ✓" },
+  "noContact": { "message": "(aucun contact trouvé)" }
+}

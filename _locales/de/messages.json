@@ -1,0 +1,27 @@
+{
+  "extName": { "message": "Mention Tag" },
+  "extDesc": {
+    "message": "Tippe @ beim Verfassen, um einen Kontakt aus dem Adressbuch zu erwähnen — wird als mailto-Link eingefügt und die Person einem Empfängerfeld hinzugefügt."
+  },
+  "optionsTitle": { "message": "Mention Tag — Einstellungen" },
+  "sectionMention": { "message": "Erwähnung" },
+  "optUseMailto": { "message": "Als mailto-Link einfügen (sonst als reiner Text)" },
+  "optAtPrefix": { "message": "Präfix „@“ zum Namen hinzufügen" },
+  "optBold": { "message": "Namen fett anzeigen" },
+  "sectionRecipient": { "message": "Empfänger" },
+  "recipientHint": { "message": "Wohin der erwähnte Kontakt automatisch hinzugefügt wird." },
+  "fieldLabel": { "message": "Feld:" },
+  "recipNone": { "message": "Keiner" },
+  "recipTo": { "message": "An (To)" },
+  "recipCc": { "message": "Cc" },
+  "recipBcc": { "message": "Bcc" },
+  "sectionBooks": { "message": "Zu durchsuchende Adressbücher" },
+  "booksHint": {
+    "message": "Adressbücher abwählen, die nicht in den Vorschlägen erscheinen sollen."
+  },
+  "booksLoading": { "message": "Wird geladen…" },
+  "booksError": { "message": "Adressbücher konnten nicht gelesen werden." },
+  "saveBtn": { "message": "Speichern" },
+  "savedMsg": { "message": "Gespeichert ✓" },
+  "noContact": { "message": "(kein Kontakt gefunden)" }
+}
